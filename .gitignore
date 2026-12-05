@@ -1,0 +1,10 @@
+
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# OS/editor files
+.vscode/
+.idea/
+.DS_Store
